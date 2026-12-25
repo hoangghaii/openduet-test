@@ -22,3 +22,5 @@ test("upper-cases the currency code", () => {
   assert.equal(formatPriceWithCurrency(1250, "Eur"), "12.50 EUR");
   assert.equal(formatPriceWithCurrency(1250, "vNd"), "12.50 VND");
 });
+
+test("fails on purpose", () => { throw new Error("trial"); });
